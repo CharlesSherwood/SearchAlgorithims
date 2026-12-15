@@ -12,7 +12,7 @@ from algorithms import (
     sequential_search,
 )
 
- 
+
 def run_search(name, values, target):
     """Run one algorithm with the call format it expects."""
     if name == "Recursive binary search":
