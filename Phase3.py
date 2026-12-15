@@ -16,7 +16,7 @@ from algorithms import (
     sequential_search,
 )
 
-DATA_SIZES = [5_000]
+DATA_SIZES = [5_000, 50_000, 100_000, 150_000, 1_000_000]
 NUMBER_OF_TRIALS = 10
 RESULTS_FILE = Path(__file__).resolve().parent / "results.csv"
 
